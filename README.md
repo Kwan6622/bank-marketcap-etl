@@ -82,25 +82,6 @@ bank-marketcap-etl/
 
 ---
 
-# Installation
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/bank-marketcap-etl.git
-cd bank-marketcap-etl
-```
-
-
----
-
 # Requirements
 
 Create a `requirements.txt` file with:
@@ -110,6 +91,23 @@ pandas
 beautifulsoup4
 requests
 lxml
+```
+
+---
+
+# Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/bank-marketcap-etl.git
+cd bank-marketcap-etl
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
 ```
 
 ---
